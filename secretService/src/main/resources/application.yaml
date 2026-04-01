@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: secretService
+server:
+  port: 8088
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: prometheus
+  metrics:
+    export:
+      prometheus:
+        enabled: true
